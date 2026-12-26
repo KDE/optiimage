@@ -174,7 +174,7 @@
     <p xml:lang="ka">იყენებს შემდეგ პროგრამებს:</p>
     <p xml:lang="ko">다음 도구를 사용합니다:</p>
     <p xml:lang="lt">Programa naudoja šiuos įrankius:</p>
-    <p xml:lang="lv">Programmas izmanto šādus rīkus:</p>
+    <p xml:lang="lv">Programma izmanto šādus rīkus:</p>
     <p xml:lang="nl">De volgende hulpmiddelen worden gebruikt:</p>
     <p xml:lang="pl">Używa następujących narzędzi:</p>
     <p xml:lang="pt-BR">Ele utiliza as seguintes ferramentas:</p>
@@ -312,7 +312,7 @@
       <li xml:lang="ka">cwebp-ს WebP გამოსახულებებისთვის</li>
       <li xml:lang="ko">WebP 이미지: cwebp</li>
       <li xml:lang="lt">WebP paveikslams – cwebp</li>
-      <li xml:lang="lv">„cwebp“ „WebP„ attēlu apstrādei</li>
+      <li xml:lang="lv">„cwebp“ „WebP“ attēlu apstrādei</li>
       <li xml:lang="nl">cwebp voor WebP-afbeeldingen</li>
       <li xml:lang="pl">cwebp do obrazów WebP</li>
       <li xml:lang="pt-BR">cwebp para imagens WebP</li>
