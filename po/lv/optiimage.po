@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: optiimage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-31 00:43+0000\n"
-"PO-Revision-Date: 2024-12-02 18:34+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -130,7 +131,7 @@ msgstr "Iestatījumi"
 #: contents/ui/SettingsPage.qml:18
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: contents/ui/SettingsPage.qml:24
 #, kde-format
@@ -150,7 +151,7 @@ msgstr "Saspiesto attēlu saglabāt jaunā datnē"
 #: contents/ui/SettingsPage.qml:54
 #, kde-format
 msgid "Suffix to append at the end of new file"
-msgstr "Datnes beigām pievienojamais piedēklis"
+msgstr "Datnes nosaukuma beigām pievienojamais sufikss"
 
 #: contents/ui/SettingsPage.qml:64
 #, kde-format
