@@ -247,7 +247,7 @@ msgstr "Carl Schwan"
 #: main.cpp:33
 #, kde-format
 msgid "Maintainer"
-msgstr "Kuzatuvçi"
+msgstr "Taʼminotçi"
 
 #: main.cpp:34
 #, kde-format
